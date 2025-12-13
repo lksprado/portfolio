@@ -302,11 +302,11 @@ img {
   width: 100%;
 }
 .skills__python {
-  width: 100%;
+  width: 90%;
 }
 
 .skills__sql {
-  width: 100%;
+  width: 90%;
 }
 
 .skills__aws {
@@ -314,7 +314,7 @@ img {
 }
 
 .skills__databricks {
-  width: 75%;
+  width: 50%;
 }
 
 /* ===== EXPERIENCE ===== */
@@ -498,26 +498,15 @@ img {
     padding: 4rem 0 2rem;
   }
   .home__social {
+    padding-top: 0;
+    padding-bottom: 2.5rem;
     flex-direction: row;
+    align-self: flex-end;
   }
   .home__social-icon {
     margin-bottom: 0;
-    /* margin-right: var(--mb-4); */
-    margin-right: 1.2rem;
+    margin-right: var(--mb-4);
   }
-  .home__badge {
-    position: absolute;
-    left: 38%;
-    top: 65%;
-    bottom: 22%;
-  }
-
-  .home__badge img {
-    width: 180px;     /* ponto ideal para hero */
-    max-width: 100%;
-    height: auto;
-  }
-
   .home__img {
     width: 300px;
     bottom: 25%;
